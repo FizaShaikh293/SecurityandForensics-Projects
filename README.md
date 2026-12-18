@@ -26,9 +26,7 @@ The game includes scenarios involving:
 **Tech Stack:**
 React JavaScript Vite Framer Motion Lucide React HTML CSS JSON Vercel
 
-🎮 Play Log Detective
-
-💻 View Project
+🎮 [Play Log Detective](https://log-detective.vercel.app/)
 
 SIEM logs, but with XP and dramatic neon lighting. 💚
 
@@ -53,8 +51,6 @@ During the project I:
 **Tech Stack:**
 Wazuh Windows 11 Sysmon Kali Linux VirtualBox Windows Event Logs
 
-🔍 View SOC Monitoring Lab
-
 ---
 
 ### 🎣 Automated Phishing Analysis Tool
@@ -78,7 +74,6 @@ Key features:
 **Tech Stack:**
 Python VirusTotal API WHOIS Requests Rich unittest
 
-💻 [View Automated Phishing Analysis Tool](./Automated-Phishing-Analysis)
 
 ---
 
@@ -87,8 +82,6 @@ Python VirusTotal API WHOIS Requests Rich unittest
 A hands-on web application security project exploring how improper input validation can lead to directory traversal vulnerabilities.
 
 The project demonstrates how manipulated file paths can be used to access files outside an application's intended directory and explores defensive approaches to the vulnerability.
-
-💻 View Project
 
 ---
 
@@ -106,7 +99,6 @@ The project combines blockchain analysis, behavioural feature engineering, machi
 - Anomaly detection
 - Privacy-preserving analysis
 
-💻 View Project
 
 ---
 
