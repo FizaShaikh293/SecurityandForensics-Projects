@@ -1,0 +1,25 @@
+From: IT Support <support@example.test>
+To: employee@company.test
+Subject: Urgent: Your Account Requires Verification
+Date: Fri, 18 Dec 2026 10:30:00 +0000
+Message-ID: <test123@example.test>
+Return-Path: <support@example.test>
+Received: from mail.example.test (192.0.2.25)
+Authentication-Results: mx.company.test;
+    spf=fail;
+    dkim=fail;
+    dmarc=fail
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Dear Employee,
+
+Your company email account requires immediate verification.
+
+Failure to verify your account may result in temporary suspension.
+
+Please review the following link:
+http://login-example.test/verify
+
+Thank you,
+IT Support Team
